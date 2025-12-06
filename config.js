@@ -1,18 +1,21 @@
 // config.js
 
-export const META_TOKEN = "EAALsIBWyS2kBQP2AG7KjSJcdZC2pXQYOmKe29TzrFG5sFx0PNrsUwztsNh0owVwLeovZCmJwyc2zCGMTaIqcWM2oZCixYZBkHhFFk8RrZAOS9bz0DZBHyEreZBcZAGWg2gGE0gf7hxjNE57rtVXd2ey8an4ekEKnwZC1kisRVFZB381pgj7y2ZCLPwXl9MZACS4Hk2XGaAZDZD";
+// הטוקן הקבוע שהפקת מ־System User (לא הטוקן הזמני של 60 דקות!)
+export const WHATSAPP_TOKEN = "EAALsIBWyS2kBQDZC4fSJoV6J7JNJZAjSjfgB6rcZBygUEOcmj1izaMBtUIqJ182Q3FZCytKIZAgboAVx7uMYUJ57LKduUfuEbQO4TcVokGBusdQqjAmRvUa98S3xv19CPcaZAjIv1OOezGqptO8cgcYpNZAT1450UolcyzxTuZAw5Ck9lQ7h47dXAaKZB5Pvr5A2OZCAZDZD"; 
+
+// מזהה המספר מה־Meta (לא לשנות)
 export const PHONE_NUMBER_ID = "868223246382487";
 
-// ה-Verify Token שאת בוחרת לבד — זה מה שתכניסי בפייסבוק
+// ה-verify token שהגדרנו ב־Webhook
 export const VERIFY_TOKEN = "1234";
 
-// פרטי AliExpress (לא חובה אם כרגע לא משתמשים)
+// פרטי AliExpress (כמו שהיו לך)
 export const ALI_APP_KEY = "521750";
-export const ALI_APP_SECRET = "VKKjA59x7SXBUNuHWnLDE28RPBXWEEV";
+export const ALI_APP_SECRET = "VKKjA59x7SXBUNuHWNnLDE28RPBXWEEV"; // מה שיש לך שם
 export const ALI_TRACKING_ID = "Danieli";
 
 export default {
-  META_TOKEN,
+  WHATSAPP_TOKEN,
   PHONE_NUMBER_ID,
   VERIFY_TOKEN,
   ALI_APP_KEY,
